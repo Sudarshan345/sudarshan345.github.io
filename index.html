@@ -24,8 +24,12 @@ a{color:var(--accent)}
 .hero.open .meta{display:flex}
 .hero.open .hint{display:none}
 .pill{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 14px;font-size:.88rem;color:#e6f4f2}
-.btn{display:none;margin-top:22px;background:#5eead4;color:#06302c;text-decoration:none;font-weight:600;padding:11px 24px;border-radius:10px}
-.hero.open .btn{display:inline-block}
+.actions{display:none;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.hero.open .actions{display:flex}
+.btn{background:#5eead4;color:#06302c;text-decoration:none;font-weight:600;padding:11px 24px;border-radius:10px}
+.btn:hover{background:#99f6e4}
+.btn.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn.alt:hover{background:rgba(255,255,255,.12)}
 #more{display:none}
 #more.show{display:block;animation:fade .6s ease}
 @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
@@ -64,7 +68,11 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 20px 4
     <span class="pill">6.5+ years experience</span>
     <span class="pill">Authorized to work in the U.S.</span>
   </div>
-  <a class="btn" href="mailto:sudarshan.pucha@gmail.com">Get in touch</a>
+  <div class="actions">
+    <a class="btn" href="mailto:sudarshan.pucha@gmail.com">Get in touch</a>
+    <a class="btn alt" href="Venkata_Sudarshan_Pucha_Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/p-v-sudarshan-reddy-javadeveloper/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
 </header>
 
 <div id="more">
@@ -131,7 +139,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 20px 4
   </section>
 </main>
 <footer>
-  <a href="mailto:sudarshan.pucha@gmail.com">sudarshan.pucha@gmail.com</a><br>
+  <a href="mailto:sudarshan.pucha@gmail.com">sudarshan.pucha@gmail.com</a> &middot; <a href="https://www.linkedin.com/in/p-v-sudarshan-reddy-javadeveloper/" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="Venkata_Sudarshan_Pucha_Resume.pdf" target="_blank" rel="noopener">Resume</a><br>
   &copy; 2026 Venkata Sudarshan Pucha
 </footer>
 </div>
