@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Venkata Sudarshan Pucha | Senior Java Backend Developer</title>
+<meta name="claude:search" content="Personal portfolio page of Venkata Sudarshan Pucha, a senior Java backend developer in Birmingham, Alabama. Shows only his name at first; clicking the name reveals a summary, skills, work experience on Pfizer and JLL projects, and education. Clean, modern, light and dark themes. Similar to an interactive online resume.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Senior Java Backend Developer. Java 17, Spring Boot, REST APIs, microservices, SQL.">
+<style>
+:root{--bg:#f7f8fa;--card:#ffffff;--fg:#14181f;--muted:#5d6675;--line:#e3e6ec;--accent:#0f766e;--accent-soft:#e0f2f0;--hero1:#0f2a2e;--hero2:#134e4a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--card:#161b22;--fg:#eef1f5;--muted:#9aa4b2;--line:#262d38;--accent:#5eead4;--accent-soft:#12302d;--hero1:#0b1f22;--hero2:#0f3a37;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1116;--card:#161b22;--fg:#eef1f5;--muted:#9aa4b2;--line:#262d38;--accent:#5eead4;--accent-soft:#12302d;--hero1:#0b1f22;--hero2:#0f3a37;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px;transition:min-height .5s ease}
+.hero.open{min-height:0;padding:56px 24px 48px}
+.tag{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#99f6e4;margin-bottom:14px}
+#name{all:unset;cursor:pointer;font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(2.2rem,8vw,4rem);line-height:1.15;border-bottom:2px solid #5eead4;padding-bottom:6px}
+#name:focus-visible{outline:2px solid #5eead4;outline-offset:8px}
+.hint{margin-top:16px;color:#cfe3e1;font-size:.95rem}
+.meta{display:none;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.hero.open .meta{display:flex}
+.hero.open .hint{display:none}
+.pill{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 14px;font-size:.88rem;color:#e6f4f2}
+.btn{display:none;margin-top:22px;background:#5eead4;color:#06302c;text-decoration:none;font-weight:600;padding:11px 24px;border-radius:10px}
+.hero.open .btn{display:inline-block}
+#more{display:none}
+#more.show{display:block;animation:fade .6s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+main{max-width:900px;margin:0 auto;padding:12px 20px 40px}
+section{margin-top:40px}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:1.6rem;margin:0 0 18px;display:flex;align-items:center;gap:12px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:18px}
+.stat{background:var(--accent-soft);border-radius:12px;padding:16px;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--accent);font-family:Georgia,serif}
+.stat span{font-size:.85rem;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.skills h3{margin:0 0 10px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{background:var(--accent-soft);color:var(--accent);border-radius:8px;padding:3px 10px;font-size:.86rem;font-weight:500}
+.job{border-left:3px solid var(--accent);padding-left:20px;margin-left:4px}
+.job h3{margin:0;font-size:1.15rem}
+.job .sub{color:var(--muted);font-size:.92rem;margin-bottom:14px}
+.proj{margin-bottom:22px}
+.proj h4{margin:0 0 6px;font-size:1rem}
+.proj .when{color:var(--muted);font-weight:400;font-size:.88rem}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:7px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 20px 40px;border-top:1px solid var(--line)}
+@media (max-width:520px){.job{padding-left:14px}}
+</style>
+</head>
+<body>
+<header class="hero" id="hero">
+  <span class="tag">Senior Java Backend Developer</span>
+  <button id="name" aria-expanded="false" aria-controls="more">Venkata Sudarshan Pucha</button>
+  <div class="hint">Click my name to know more</div>
+  <div class="meta">
+    <span class="pill">Birmingham, Alabama</span>
+    <span class="pill">6.5+ years experience</span>
+    <span class="pill">Authorized to work in the U.S.</span>
+  </div>
+  <a class="btn" href="mailto:sudarshan.pucha@gmail.com">Get in touch</a>
+</header>
+
+<div id="more">
+<main>
+  <section>
+    <h2>About</h2>
+    <div class="card">
+      <p style="margin:0">Java backend engineer with more than six years of experience developing, enhancing and supporting enterprise applications using Java 17+, Spring Boot, RESTful APIs and SQL databases. I independently designed and built the REST APIs for a Pfizer visual inspection and defect-tracking application in a GMP-regulated manufacturing environment. My work covers backend services, database integration, API and SQL performance tuning, Postman-based API testing, Jenkins CI/CD and production release support. With a B.Tech in Mechanical Engineering, I also bring practical exposure to manufacturing and industrial systems.</p>
+      <div class="stats">
+        <div class="stat"><b>6.5+</b><span>Years of experience</span></div>
+        <div class="stat"><b>100+</b><span>REST APIs built</span></div>
+        <div class="stat"><b>GMP</b><span>Regulated environment</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Programming</h3><div class="chips"><span class="chip">Java 17+</span><span class="chip">SQL</span></div></div>
+      <div class="card"><h3>Backend</h3><div class="chips"><span class="chip">Spring Boot</span><span class="chip">Spring MVC</span><span class="chip">Spring JDBC</span><span class="chip">Spring AOP</span><span class="chip">REST APIs</span><span class="chip">Microservices</span></div></div>
+      <div class="card"><h3>Databases</h3><div class="chips"><span class="chip">MS SQL Server</span><span class="chip">PostgreSQL</span><span class="chip">Oracle</span></div></div>
+      <div class="card"><h3>Testing</h3><div class="chips"><span class="chip">Postman</span><span class="chip">REST API testing</span></div></div>
+      <div class="card"><h3>Build and CI/CD</h3><div class="chips"><span class="chip">Maven</span><span class="chip">Jenkins</span><span class="chip">Git</span><span class="chip">SVN</span></div></div>
+      <div class="card"><h3>Tools and reporting</h3><div class="chips"><span class="chip">Eclipse</span><span class="chip">VS Code</span><span class="chip">Jira</span><span class="chip">SSRS</span></div></div>
+      <div class="card"><h3>Ways of working</h3><div class="chips"><span class="chip">Agile / Scrum</span><span class="chip">API design</span><span class="chip">Production support</span><span class="chip">Debugging</span><span class="chip">Release support</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="card">
+      <div class="job">
+        <h3>Senior Software Engineer, Cognizant Technology Solutions</h3>
+        <div class="sub">Nov 2019 to Apr 2026 &middot; Hyderabad, India</div>
+
+        <div class="proj">
+          <h4>Pfizer: IIoT Visual Inspection and Defect Tracking <span class="when">Mar 2020 to Apr 2026</span></h4>
+          <ul>
+            <li>Independently designed, developed and enhanced Java 17+ and Spring Boot backend services and 100+ REST APIs for visual inspection, defect tracking, reporting and dashboards across multiple equipment lines and production batches.</li>
+            <li>Integrated the APIs with MS SQL Server and PostgreSQL for inspection-data processing, reporting and manufacturing dashboards.</li>
+            <li>Improved API performance through Java code optimization, SQL query tuning and fewer unnecessary database calls.</li>
+            <li>Supported a production manufacturing application in a GMP-regulated environment.</li>
+            <li>Contributed to digital plant integrations that connect equipment lines to central performance dashboards, helping reduce manual data-reconciliation effort.</li>
+            <li>Tested APIs with Postman and supported planned releases and post-release issue resolution.</li>
+            <li>Worked with Jenkins-based CI/CD and collaborated with QA, plant operations and product owners in a 10-member Agile/Scrum team.</li>
+          </ul>
+        </div>
+
+        <div class="proj" style="margin-bottom:0">
+          <h4>JLL Malaysia: Document Management System <span class="when">Nov 2019 to Mar 2020</span></h4>
+          <ul>
+            <li>Contributed to Spring Boot REST services for document creation, indexing, retrieval and disposition as part of a legacy platform modernization.</li>
+            <li>Supported Oracle data-access and business-logic layers, implemented Spring AOP for logging and auditing, and integrated Ehcache for frequently accessed document data.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="card"><b>B.Tech, Mechanical Engineering</b><br><span style="color:var(--muted)">JNTU Anantapur &middot; 2015</span></div>
+  </section>
+</main>
+<footer>
+  <a href="mailto:sudarshan.pucha@gmail.com">sudarshan.pucha@gmail.com</a><br>
+  &copy; 2026 Venkata Sudarshan Pucha
+</footer>
+</div>
+
+<script>
+var b=document.getElementById('name'),h=document.getElementById('hero'),m=document.getElementById('more');
+b.addEventListener('click',function(){
+  var open=!h.classList.contains('open');
+  h.classList.toggle('open',open);
+  m.classList.toggle('show',open);
+  b.setAttribute('aria-expanded',open);
+  if(open){setTimeout(function(){m.scrollIntoView({behavior:'smooth',block:'start'});},250);}
+  else{window.scrollTo({top:0,behavior:'smooth'});}
+});
+</script>
+</body>
+</html>
