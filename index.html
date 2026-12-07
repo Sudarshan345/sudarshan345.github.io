@@ -5,7 +5,11 @@
 <title>Venkata Sudarshan Pucha | Senior Java Backend Developer</title>
 <meta name="claude:search" content="Interactive personal portfolio of Venkata Sudarshan Pucha, a senior Java backend developer in Birmingham, Alabama. Click his name to reveal an animated summary, skills, a backend request-flow diagram, work experience on Pfizer and JLL projects, and education. Light and dark themes. Similar to an interactive online resume.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Senior Java Backend Developer. Java 17, Spring Boot, REST APIs, microservices, SQL.">
+<meta name="description" content="Senior Java Backend Developer in Birmingham, AL. Java 17, Spring Boot, REST APIs, microservices, SQL. Experience in GMP-regulated manufacturing software.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Venkata Sudarshan Pucha | Senior Java Backend Developer">
+<meta property="og:description" content="Java 17, Spring Boot, REST APIs and SQL. 6.5+ years building enterprise backends, including GMP-regulated manufacturing software.">
+<meta name="twitter:card" content="summary">
 <style>
 :root{--bg:#f6f8fa;--card:#fff;--fg:#14181f;--muted:#5d6675;--line:#e3e6ec;--accent:#0f766e;--accent2:#0ea5e9;--soft:#e0f2f0;--hero1:#0a1f24;--hero2:#134e4a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1117;--card:#161b22;--fg:#eef1f5;--muted:#9aa4b2;--line:#262d38;--accent:#5eead4;--accent2:#38bdf8;--soft:#12302d;--hero1:#08171a;--hero2:#0f3a37;color-scheme:dark}}
@@ -82,6 +86,26 @@ ul{margin:0;padding-left:20px}li{margin-bottom:7px}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 20px 40px;border-top:1px solid var(--line)}
 @media (max-width:520px){.job{padding-left:14px}.proj::before{left:-23px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.fact{background:var(--soft);border-radius:12px;padding:14px 16px}
+.fact span{display:block;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fact b{color:var(--fg);font-weight:600}
+.case{margin-bottom:22px}
+.case dl{display:grid;grid-template-columns:110px 1fr;gap:6px 14px;margin:10px 0 12px;font-size:.95rem}
+.case dt{color:var(--accent);font-weight:600}
+.case dd{margin:0}
+details{margin-top:8px}
+summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:.92rem}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+details ul{margin-top:10px}
+.gmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px}
+.gmp div{background:var(--soft);border-radius:12px;padding:14px 16px;font-size:.93rem}
+.gmp b{display:block;color:var(--accent);margin-bottom:2px}
+.faq details{border-bottom:1px solid var(--line);padding:12px 0;margin:0}
+.faq details:last-child{border-bottom:0}
+.faq p{margin:8px 0 0;color:var(--muted)}
+@media (max-width:520px){.case dl{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -111,12 +135,23 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 20px 4
       <div class="stats">
         <div class="stat"><b><span data-n="6.5" data-d="1">6.5</span>+</b><span>Years of experience</span></div>
         <div class="stat"><b><span data-n="100" data-d="0">100</span>+</b><span>REST APIs built</span></div>
-        <div class="stat"><b><span data-n="10" data-d="0">10</span></b><span>Member Agile team</span></div>
         <div class="stat"><b>GMP</b><span>Regulated environment</span></div>
       </div>
     </div>
   </section>
 
+
+  <section class="rv">
+    <h2>Quick facts</h2>
+    <div class="card"><div class="facts">
+      <div class="fact"><span>Location</span><b>Birmingham, Alabama</b></div>
+      <div class="fact"><span>Work authorization</span><b>Authorized to work in the U.S.</b></div>
+      <div class="fact"><span>Sponsorship</span><b>None required</b></div>
+      <div class="fact"><span>Experience</span><b>6.5+ years, Java backend</b></div>
+      <div class="fact"><span>Core stack</span><b>Java 17+, Spring Boot, SQL</b></div>
+      <div class="fact"><span>Looking for</span><b>Java backend developer roles</b></div>
+    </div></div>
+  </section>
   <section class="rv">
     <h2>How my work flows</h2>
     <div class="card">
@@ -130,43 +165,57 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 20px 4
     </div>
   </section>
 
+
   <section class="rv">
     <h2>Skills</h2>
     <div class="skills">
+      <div class="card"><h3>Core strengths</h3><div class="chips"><span class="chip">Problem solving</span><span class="chip">Logical thinking</span><span class="chip">Data structures</span><span class="chip">Algorithms</span></div></div>
       <div class="card"><h3>Programming</h3><div class="chips"><span class="chip">Java 17+</span><span class="chip">SQL</span></div></div>
       <div class="card"><h3>Backend</h3><div class="chips"><span class="chip">Spring Boot</span><span class="chip">Spring MVC</span><span class="chip">Spring JDBC</span><span class="chip">Spring AOP</span><span class="chip">REST APIs</span><span class="chip">Microservices</span></div></div>
       <div class="card"><h3>Databases</h3><div class="chips"><span class="chip">MS SQL Server</span><span class="chip">PostgreSQL</span><span class="chip">Oracle</span></div></div>
-      <div class="card"><h3>Testing</h3><div class="chips"><span class="chip">Postman</span><span class="chip">REST API testing</span></div></div>
+      <div class="card"><h3>Testing</h3><div class="chips"><span class="chip">JUnit</span><span class="chip">Postman</span><span class="chip">REST API testing</span></div></div>
+      <div class="card"><h3>Frontend (beginner)</h3><div class="chips"><span class="chip">JavaScript</span><span class="chip">ReactJS</span></div></div>
       <div class="card"><h3>Build and CI/CD</h3><div class="chips"><span class="chip">Maven</span><span class="chip">Jenkins</span><span class="chip">Git</span><span class="chip">SVN</span></div></div>
-      <div class="card"><h3>Tools and reporting</h3><div class="chips"><span class="chip">Eclipse</span><span class="chip">VS Code</span><span class="chip">Jira</span><span class="chip">SSRS</span></div></div>
+      <div class="card"><h3>Tools and reporting</h3><div class="chips"><span class="chip">Eclipse</span><span class="chip">VS Code</span><span class="chip">Jira</span><span class="chip">SSRS reports</span></div></div>
       <div class="card"><h3>Ways of working</h3><div class="chips"><span class="chip">Agile / Scrum</span><span class="chip">API design</span><span class="chip">Production support</span><span class="chip">Debugging</span><span class="chip">Release support</span></div></div>
     </div>
   </section>
 
   <section class="rv">
-    <h2>Experience</h2>
+    <h2>Experience and selected work</h2>
     <div class="card">
       <div class="job">
         <h3>Senior Software Engineer, Cognizant Technology Solutions</h3>
         <div class="sub">Nov 2019 to Apr 2026 &middot; Hyderabad, India</div>
-        <div class="proj">
+
+        <div class="proj case">
           <h4>Pfizer: IIoT Visual Inspection and Defect Tracking <span class="when">Mar 2020 to Apr 2026</span></h4>
+          <dl>
+            <dt>Context</dt><dd>A GMP-regulated manufacturing application for visual inspection, defect tracking, reporting and dashboards across multiple equipment lines and production batches.</dd>
+            <dt>What I built</dt><dd>Independently designed and developed Java 17+ and Spring Boot backend services and 100+ REST APIs, integrated with MS SQL Server and PostgreSQL.</dd>
+            <dt>Improvements</dt><dd>Faster APIs through code optimization, SQL query tuning and fewer unnecessary database calls.</dd>
+            <dt>Impact</dt><dd>Contributed to digital plant integrations that connect equipment lines to central dashboards, helping reduce manual data-reconciliation effort.</dd>
+          </dl>
+          <div class="chips"><span class="chip">Java 17+</span><span class="chip">Spring Boot</span><span class="chip">REST APIs</span><span class="chip">SQL Server</span><span class="chip">PostgreSQL</span><span class="chip">Postman</span><span class="chip">Jenkins</span></div>
+          <details><summary>Full responsibilities</summary>
           <ul>
-            <li>Independently designed, developed and enhanced Java 17+ and Spring Boot backend services and 100+ REST APIs for visual inspection, defect tracking, reporting and dashboards across multiple equipment lines and production batches.</li>
-            <li>Integrated the APIs with MS SQL Server and PostgreSQL for inspection-data processing, reporting and manufacturing dashboards.</li>
-            <li>Improved API performance through Java code optimization, SQL query tuning and fewer unnecessary database calls.</li>
+            <li>Designed, developed and enhanced backend services and 100+ REST APIs for inspection, defect tracking, reporting and dashboard workflows.</li>
+            <li>Integrated REST APIs with MS SQL Server and PostgreSQL for inspection-data processing and manufacturing dashboards.</li>
+            <li>Improved API performance through Java code optimization, SQL query tuning and fewer database calls.</li>
             <li>Supported a production manufacturing application in a GMP-regulated environment.</li>
-            <li>Contributed to digital plant integrations that connect equipment lines to central performance dashboards, helping reduce manual data-reconciliation effort.</li>
             <li>Tested APIs with Postman and supported planned releases and post-release issue resolution.</li>
-            <li>Worked with Jenkins-based CI/CD and collaborated with QA, plant operations and product owners in a 10-member Agile/Scrum team.</li>
-          </ul>
+            <li>Worked with Jenkins-based CI/CD and collaborated with QA, plant operations and product owners in an Agile/Scrum team.</li>
+          </ul></details>
         </div>
-        <div class="proj" style="margin-bottom:0">
+
+        <div class="proj case" style="margin-bottom:0">
           <h4>JLL Malaysia: Document Management System <span class="when">Nov 2019 to Mar 2020</span></h4>
-          <ul>
-            <li>Contributed to Spring Boot REST services for document creation, indexing, retrieval and disposition as part of a legacy platform modernization.</li>
-            <li>Supported Oracle data-access and business-logic layers, implemented Spring AOP for logging and auditing, and integrated Ehcache for frequently accessed document data.</li>
-          </ul>
+          <dl>
+            <dt>Context</dt><dd>A legacy platform modernization for document creation, indexing, retrieval and disposition.</dd>
+            <dt>What I built</dt><dd>Contributed to Spring Boot REST services and supported the Oracle data-access and business-logic layers.</dd>
+            <dt>Techniques</dt><dd>Spring AOP for logging and auditing, and Ehcache for frequently accessed document data.</dd>
+          </dl>
+          <div class="chips"><span class="chip">Spring Boot</span><span class="chip">Spring AOP</span><span class="chip">Oracle</span><span class="chip">Ehcache</span></div>
         </div>
       </div>
     </div>
@@ -175,6 +224,16 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 20px 4
   <section class="rv">
     <h2>Education</h2>
     <div class="card"><b>B.Tech, Mechanical Engineering</b><br><span style="color:var(--muted)">JNTU Anantapur &middot; 2015</span></div>
+  </section>
+
+  <section class="rv">
+    <h2>FAQ</h2>
+    <div class="card faq">
+      <details><summary>Where are you based?</summary><p>Birmingham, Alabama.</p></details>
+      <details><summary>What roles are you looking for?</summary><p>Java backend developer roles, working with Spring Boot, REST APIs and SQL databases.</p></details>
+      <details><summary>What is your strongest area?</summary><p>Designing and building REST APIs, integrating them with SQL databases, and tuning performance.</p></details>
+      <details><summary>How can I contact you?</summary><p>Email me at <a href="mailto:sudarshan.pucha@gmail.com">sudarshan.pucha@gmail.com</a> or message me on <a href="https://www.linkedin.com/in/p-v-sudarshan-reddy-javadeveloper/" target="_blank" rel="noopener">LinkedIn</a>.</p></details>
+    </div>
   </section>
 </main>
 <footer>
